@@ -9,7 +9,7 @@ dependencies {
         //Mojarra
         api 'jakarta.faces:jakarta.faces-api:4.1.2'
 
-        api 'io.github.classgraph:classgraph:4.8.200'
+        api 'io.github.classgraph:classgraph:4.8.201'
 
         //Jakarta EE (if not covered by Spring Boot)
         api 'jakarta.enterprise:jakarta.enterprise.cdi-api:4.1.0'
@@ -24,7 +24,7 @@ dependencies {
         api 'net.bootsfaces:bootsfaces:2.0.1'
 
         //Primefaces
-        api 'org.primefaces:primefaces:15.0.20'
+        api 'org.primefaces:primefaces:15.0.21'
         api 'org.primefaces:primefaces-themes:15.0.20'
         api "org.primefaces.extensions:primefaces-extensions:15.0.19"
         api "org.primefaces.extensions:resources-monacoeditor:15.0.19"
