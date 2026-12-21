@@ -24,10 +24,12 @@ dependencies {
         api 'net.bootsfaces:bootsfaces:2.0.1'
 
         //Primefaces
-        api 'org.primefaces:primefaces:15.0.21'
-        api 'org.primefaces:primefaces-themes:15.0.22'
-        api "org.primefaces.extensions:primefaces-extensions:15.0.21"
-        api "org.primefaces.extensions:resources-monacoeditor:15.0.21"
+        def primefacesVersion = '15.0.22'
+        api "org.primefaces:primefaces:$primefacesVersion"
+        api "org.primefaces:primefaces-themes:$primefacesVersion"
+        def primefacesExtensionsVersion = '15.0.21'
+        api "org.primefaces.extensions:primefaces-extensions:$primefacesExtensionsVersion"
+        api "org.primefaces.extensions:resources-monacoeditor:$primefacesExtensionsVersion"
 
         api 'org.jboss.weld.servlet:weld-servlet-core:6.0.4.Final'
 
@@ -36,12 +38,13 @@ dependencies {
         api 'org.apache.openwebbeans:openwebbeans-el22:4.1.1'
 
         //MyFaces Tobago
-        api 'org.apache.myfaces.tobago:tobago-core:6.14.0'
-        api 'org.apache.myfaces.tobago:tobago-theme-standard:6.14.0'
-        api 'org.apache.myfaces.tobago:tobago-theme-speyside:6.14.0'
-        api 'org.apache.myfaces.tobago:tobago-theme-scarborough:6.14.0'
-        api 'org.apache.myfaces.tobago:tobago-theme-roxborough:6.13.0'
-        api 'org.apache.myfaces.tobago:tobago-theme-charlotteville:6.14.0'
+        def myFacesTobagoVersion = '6.14.0'
+        api "org.apache.myfaces.tobago:tobago-core:$myFacesTobagoVersion"
+        api "org.apache.myfaces.tobago:tobago-theme-standard:$myFacesTobagoVersion"
+        api "org.apache.myfaces.tobago:tobago-theme-speyside:$myFacesTobagoVersion"
+        api "org.apache.myfaces.tobago:tobago-theme-scarborough:$myFacesTobagoVersion"
+        api "org.apache.myfaces.tobago:tobago-theme-roxborough:$myFacesTobagoVersion"
+        api "org.apache.myfaces.tobago:tobago-theme-charlotteville:$myFacesTobagoVersion"
 
         api 'org.omnifaces:omnifaces:5.5.9'
 
