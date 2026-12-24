@@ -38,7 +38,7 @@ dependencies {
         api 'org.apache.openwebbeans:openwebbeans-el22:4.1.1'
 
         //MyFaces Tobago
-        def myFacesTobagoVersion = '6.14.0'
+        def myFacesTobagoVersion = '6.14.1'
         api "org.apache.myfaces.tobago:tobago-core:$myFacesTobagoVersion"
         api "org.apache.myfaces.tobago:tobago-theme-standard:$myFacesTobagoVersion"
         api "org.apache.myfaces.tobago:tobago-theme-speyside:$myFacesTobagoVersion"
