@@ -24,7 +24,7 @@ dependencies {
         api 'net.bootsfaces:bootsfaces:2.0.1'
 
         //Primefaces
-        def primefacesVersion = '15.0.22'
+        def primefacesVersion = '15.0.23'
         api "org.primefaces:primefaces:$primefacesVersion"
         api "org.primefaces:primefaces-themes:$primefacesVersion"
         def primefacesExtensionsVersion = '15.0.23'
