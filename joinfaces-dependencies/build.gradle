@@ -27,7 +27,7 @@ dependencies {
         def primefacesVersion = '15.0.22'
         api "org.primefaces:primefaces:$primefacesVersion"
         api "org.primefaces:primefaces-themes:$primefacesVersion"
-        def primefacesExtensionsVersion = '15.0.21'
+        def primefacesExtensionsVersion = '15.0.23'
         api "org.primefaces.extensions:primefaces-extensions:$primefacesExtensionsVersion"
         api "org.primefaces.extensions:resources-monacoeditor:$primefacesExtensionsVersion"
 
